@@ -76,3 +76,9 @@ K를 2~10으로 바꿔 비교했다. 군집 내 제곱거리 합은 6개 이후 
 
 - [상세 분석 · 지표 정의 · 한계](docs/analysis.md)
 - [근거 자료와 공개 범위](docs/sources.md)
+
+### 코드와 실행 결과
+
+합성 입력으로 재신청, 2초 중복 기준, 방향·지점 변경을 검증합니다.
+
+[실행 방법과 그래프](reproduce/) · [Python](reproduce/run.py) · [출력](reproduce/result.txt)
